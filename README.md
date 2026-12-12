@@ -1,4 +1,4 @@
-# Lenger. / All your subs in one pot
+# "Lenger." : All your subs in one pot
 
 ![Lenger pot states](design/components/pot-states.png)
 
@@ -10,8 +10,8 @@ The name comes from *leğen*, the Turkish washbasin: a monthly budget that fills
 
 | | |
 |---|---|
-| **My role** | Product owner & business analyst - problem framing, requirements (FR/NFR, business rules, acceptance criteria), UX direction, prototyping |
-| **Status** | Requirements complete · 38 screens and states designed in Figma · first no-code prototype on Base44 |
+| **My role** | Product owner & business analyst ; problem framing, requirements (FR/NFR, business rules, acceptance criteria), UX direction, prototyping |
+| **Status** | Requirements complete ; 38 screens and states designed in Figma ; first no-code prototype on Base44 |
 | **Platform** | Phase 1: PWA (installable web app). Native apps are a later decision |
 | **Tools** | Figma (UI + motion), Base44 (prototype), Word (requirements), AI image tools (visual identity, icon set) |
 | **Language / currency** | English UI, euro amounts; 6 languages in scope |
@@ -22,11 +22,11 @@ The name comes from *leğen*, the Turkish washbasin: a monthly budget that fills
 
 Subscriptions are small, automatic and spread across many cards, so people lose track of what they pay for and when.
 
-- **No single view** - payments sit on different cards, bank accounts and wallets.
-- **Annual renewals surprise people** - forgotten for eleven months, then they break one month's budget.
-- **Paying for what you no longer use** - usage drops quietly, the subscription keeps renewing.
-- **Paying for others** - parents' phone plans and family bills blur what your own lifestyle costs.
-- **Existing tools ask for too much** - bank-linked finance apps want account access; many people only want their subscriptions.
+- **No single view** ; payments sit on different cards, bank accounts and wallets.
+- **Annual renewals surprise people** ; forgotten for eleven months, then they break one month's budget.
+- **Paying for what you no longer use** ; usage drops quietly, the subscription keeps renewing.
+- **Paying for others** ; parents' phone plans and family bills blur what your own lifestyle costs.
+- **Existing tools ask for too much** ; bank-linked finance apps want account access; many people only want their subscriptions.
 
 Lenger is deliberately narrow: **no bank connection, no payments** , only a clear, user-declared picture of recurring costs, a monthly limit (the pot) and nudges to review low-value subscriptions.
 
@@ -36,10 +36,10 @@ Lenger is deliberately narrow: **no bank connection, no payments** , only a clea
 |---|---|---|---|
 | ![Home](design/screens/home-approaching.png) | ![Subscriptions](design/screens/subscriptions.png) | ![Savings](design/screens/stats-savings.png) | ![Quick review](design/screens/quick-review.png) |
 
-1. **Set up once** - pick language and currency, allow notifications, add subscriptions (name, amount, billing period, first payment date, card, tag, usage rating).
-2. **Watch the pot** - *Due this month ÷ Monthly limit* fills the pot: Comfortable (0–69%), Approaching (70–94%), Critical (95–100%), Overflowing (100%+). The pot sways each time Home opens; above 100% it tips over and pours.
-3. **Get reminded** - 1, 3 or 7 days before each charge, at 09:00 local time, plus budget alerts at 70% / 95% / 100%.
-4. **Review monthly** - on the 24th, a Quick Review lists low-rated subscriptions first; deactivate the ones you don't need.
+1. **Set up once** ; pick language and currency, allow notifications, add subscriptions (name, amount, billing period, first payment date, card, tag, usage rating).
+2. **Watch the pot** ; *Due this month ÷ Monthly limit* fills the pot: Comfortable (0–69%), Approaching (70–94%), Critical (95–100%), Overflowing (100%+). The pot sways each time Home opens; above 100% it tips over and pours.
+3. **Get reminded** ; 1, 3 or 7 days before each charge, at 09:00 local time, plus budget alerts at 70% / 95% / 100%.
+4. **Review monthly** ; on the 24th, a Quick Review lists low-rated subscriptions first; deactivate the ones you don't need.
 
 ## Key design decisions
 
@@ -50,7 +50,7 @@ Lenger is deliberately narrow: **no bank connection, no payments** , only a clea
 | Subscriptions stored as **dated versions** | Price, card and tag history must show what was true at the time |
 | Ended subscriptions are **deactivated, never deleted**; only mistaken entries can be deleted | Keeps reports honest while allowing corrections |
 | Non-default currencies **shown but excluded from totals** in Phase 1 | Mixing currencies without a rates API would give a wrong total |
-| No **"Paid"** mark in Phase 1 — history shows Past / Planned | Lenger cannot verify payments, so it doesn't claim them |
+| No **"Paid"** mark in Phase 1 - history shows Past / Planned | Lenger cannot verify payments, so it doesn't claim them |
 
 Full list: [docs/business-rules.md](docs/business-rules.md) · history of changes: [docs/decision-log.md](docs/decision-log.md)
 
@@ -93,4 +93,4 @@ Full list: [docs/business-rules.md](docs/business-rules.md) · history of change
 
 ---
 
-*Lenger is a personal portfolio project by Elife Sezen Kuşoğlu. All amounts in the designs are sample data.*
+*Lenger. is a personal portfolio project by Elife Sezen Kuşoğlu. All amounts in the designs are sample data.*
