@@ -1,4 +1,4 @@
-# Lenger — All your subs in one pot
+# Lenger. / All your subs in one pot
 
 ![Lenger pot states](design/components/pot-states.png)
 
