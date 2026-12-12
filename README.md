@@ -2,7 +2,7 @@
 
 ![Lenger pot states](design/components/pot-states.png)
 
-**Lenger** is a subscription tracker that shows how full your monthly budget "pot" is — without connecting to any bank, card or payment system. You log your subscriptions once; Lenger turns them into a payment calendar, reminders and reports that show where the money goes and which subscriptions are worth cancelling.
+**Lenger** is a subscription tracker that shows how full your monthly budget "pot" is, without connecting to any bank, card or payment system. You log your subscriptions once; Lenger turns them into a payment calendar, reminders and reports that show where the money goes and which subscriptions are worth cancelling.
 
 The name comes from *leğen*, the Turkish washbasin: a monthly budget that fills up, and can overflow.
 
@@ -10,7 +10,7 @@ The name comes from *leğen*, the Turkish washbasin: a monthly budget that fills
 
 | | |
 |---|---|
-| **My role** | Product owner & business analyst — problem framing, requirements (FR/NFR, business rules, acceptance criteria), UX direction, prototyping |
+| **My role** | Product owner & business analyst - problem framing, requirements (FR/NFR, business rules, acceptance criteria), UX direction, prototyping |
 | **Status** | Requirements complete · 38 screens and states designed in Figma · first no-code prototype on Base44 |
 | **Platform** | Phase 1: PWA (installable web app). Native apps are a later decision |
 | **Tools** | Figma (UI + motion), Base44 (prototype), Word (requirements), AI image tools (visual identity, icon set) |
@@ -22,13 +22,13 @@ The name comes from *leğen*, the Turkish washbasin: a monthly budget that fills
 
 Subscriptions are small, automatic and spread across many cards, so people lose track of what they pay for and when.
 
-- **No single view** — payments sit on different cards, bank accounts and wallets.
-- **Annual renewals surprise people** — forgotten for eleven months, then they break one month's budget.
-- **Paying for what you no longer use** — usage drops quietly, the subscription keeps renewing.
-- **Paying for others** — parents' phone plans and family bills blur what your own lifestyle costs.
-- **Existing tools ask for too much** — bank-linked finance apps want account access; many people only want their subscriptions.
+- **No single view** - payments sit on different cards, bank accounts and wallets.
+- **Annual renewals surprise people** - forgotten for eleven months, then they break one month's budget.
+- **Paying for what you no longer use** - usage drops quietly, the subscription keeps renewing.
+- **Paying for others** - parents' phone plans and family bills blur what your own lifestyle costs.
+- **Existing tools ask for too much** - bank-linked finance apps want account access; many people only want their subscriptions.
 
-Lenger is deliberately narrow: **no bank connection, no payments** — only a clear, user-declared picture of recurring costs, a monthly limit (the pot) and nudges to review low-value subscriptions.
+Lenger is deliberately narrow: **no bank connection, no payments** , only a clear, user-declared picture of recurring costs, a monthly limit (the pot) and nudges to review low-value subscriptions.
 
 ## How it works
 
@@ -36,10 +36,10 @@ Lenger is deliberately narrow: **no bank connection, no payments** — only a cl
 |---|---|---|---|
 | ![Home](design/screens/home-approaching.png) | ![Subscriptions](design/screens/subscriptions.png) | ![Savings](design/screens/stats-savings.png) | ![Quick review](design/screens/quick-review.png) |
 
-1. **Set up once** — pick language and currency, allow notifications, add subscriptions (name, amount, billing period, first payment date, card, tag, usage rating).
-2. **Watch the pot** — *Due this month ÷ Monthly limit* fills the pot: Comfortable (0–69%), Approaching (70–94%), Critical (95–100%), Overflowing (100%+). The pot sways each time Home opens; above 100% it tips over and pours.
-3. **Get reminded** — 1, 3 or 7 days before each charge, at 09:00 local time, plus budget alerts at 70% / 95% / 100%.
-4. **Review monthly** — on the 24th, a Quick Review lists low-rated subscriptions first; deactivate the ones you don't need.
+1. **Set up once** - pick language and currency, allow notifications, add subscriptions (name, amount, billing period, first payment date, card, tag, usage rating).
+2. **Watch the pot** - *Due this month ÷ Monthly limit* fills the pot: Comfortable (0–69%), Approaching (70–94%), Critical (95–100%), Overflowing (100%+). The pot sways each time Home opens; above 100% it tips over and pours.
+3. **Get reminded** - 1, 3 or 7 days before each charge, at 09:00 local time, plus budget alerts at 70% / 95% / 100%.
+4. **Review monthly** - on the 24th, a Quick Review lists low-rated subscriptions first; deactivate the ones you don't need.
 
 ## Key design decisions
 
